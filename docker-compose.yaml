@@ -1,0 +1,15 @@
+services:
+  postgres:
+    container_name: cineQuote
+    image: postgres:latest
+    ports:
+      - 5432:5432
+    environment:
+      POSTGRES_USER: quote
+      POSTGRES_PASSWORD: quote
+      POSTGRES_DB: cinequote
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
